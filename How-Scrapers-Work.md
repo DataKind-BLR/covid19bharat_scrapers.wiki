@@ -1,4 +1,4 @@
-The covid19bharat.org runs on the exact same operations (& principles) on how covid19india.org ran. Here are the details
+The [covid19bharat.org](covid19bharat.org) runs on the exact same operations (& principles) on how covid19india.org ran. Here are the details
 
 [Scrapers repo](https://github.com/DataKind-BLR/covid19bharat_scrapers) - The part where scraping data from various sources for each state are automated. It includes a command line interface as well as a telegram bot for volunteers to extract data. (More details on this later)
 
