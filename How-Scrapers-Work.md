@@ -7,3 +7,5 @@ Google Sheets - Once the data is scraped from these sources, these are added in 
 [Data repo](https://github.com/DataKind-BLR/covid19bharat_data) - This database is then compressed and re-structured and is made available as an API in this repository.
 
 [Frontend repo](https://github.com/DataKind-BLR/covid19bharat_frontend) - The API is then consumed by the front-end, which is what you see as a website (this uses reactjs + github pages)
+
+Also a great write up by the [covid19india team](https://blog.covid19india.org/2020/05/27/dataopsworkflow/) about the data operations.
