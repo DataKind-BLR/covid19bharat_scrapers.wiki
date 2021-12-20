@@ -1,0 +1,11 @@
+Firstly, thanks for pitching in to volunteer! If you want to help us out as a volunteer - please join this [telegram group](https://t.me/covid_bharat_volunteers)
+
+# Sheet Names
+
+* `Raw_Data` - Contains everyday case data that volunteers enter
+* `
+
+Some best practices followed for entering data
+
+* Be careful when adding rows. Many times, others are simultaneously editing the sheet. Ensure you don't overwrite their work.
+* 
