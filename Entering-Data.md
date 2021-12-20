@@ -3,7 +3,10 @@ Firstly, thanks for pitching in to volunteer! If you want to help us out as a vo
 # Sheet Names
 
 * `Raw_Data` - Contains everyday case data that volunteers enter
-* `
+* `Statewise` - Calculated total state level case details for that particular day (present day)
+* `Districtwise` - Calculated total district level case details for that particular day (present day)
+* `Volunteer_Tracker` - Info that contains state level sources, instructions for calculations and other info
+* 
 
 Some best practices followed for entering data
 
