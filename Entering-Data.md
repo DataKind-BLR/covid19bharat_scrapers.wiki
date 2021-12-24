@@ -1,4 +1,4 @@
-Firstly, thanks for pitching in to volunteer! If you want to help us out as a volunteer.
+Firstly, thanks for pitching in to volunteer! If you want to help us out as a volunteer, please reach out to bangalore@datakind.org
 
 # Channels
 
