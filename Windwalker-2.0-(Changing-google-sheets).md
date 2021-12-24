@@ -28,3 +28,7 @@ Open the older version `v37` file and copy the following sheets into the respect
 ### 5. Share
 
 Provide individual sheet permissions to respective volunteers in the new `v38` file.
+
+### 6. Tech Changes
+
+* Go to the data repository and add the new sheet id's url to be synched with the repository. See [this file](https://github.com/DataKind-BLR/covid19bharat_data/blob/main/src/sheets-to-csv.js)
