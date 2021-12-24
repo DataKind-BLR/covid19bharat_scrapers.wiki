@@ -29,6 +29,16 @@ Open the older version `v37` file and copy the following sheets into the respect
 
 Provide individual sheet permissions to respective volunteers in the new `v38` file.
 
-### 6. Tech Changes
+### 6. Publish to Web
 
-* Go to the data repository and add the new sheet id's url to be synched with the repository. See [this file](https://github.com/DataKind-BLR/covid19bharat_data/blob/main/src/sheets-to-csv.js)
+In the google sheet go to `File` -> `Share` -> `Publish to Web` & copy the url to the sheet
+
+### 7. Make Tech Changes
+
+Go to the data repository and add the new sheet id's url to be synched with the repository. See [this file](https://github.com/DataKind-BLR/covid19bharat_data/blob/main/src/sheets-to-csv.js). Make the following changes mentioned below in that file
+
+1. Create a new variable `const PUBLISHED_SHEET_ID_37=...` the value is only the id from the url, not the complete url. Eg: if the published url from Step 6 contains something like `https://docs.google.com/spreadsheets/d/e/abracadabra/pubhtml`, then only assign the `abracadabra` part of the url to the variable
+
+2. Synch all the sheets (using sheet ids) for the published url file [over here](https://github.com/DataKind-BLR/covid19bharat_data/blob/49a8ea9d661b87d7e610566a4fb778fe945374b7/src/sheets-to-csv.js#L168). You can sync selected sheets based on it's ids which need to be added to the array of arrays.
+
+3. Synch only the last 2 published urls with the API at the [end of the file](https://github.com/DataKind-BLR/covid19bharat_data/blob/49a8ea9d661b87d7e610566a4fb778fe945374b7/src/sheets-to-csv.js#L276)
