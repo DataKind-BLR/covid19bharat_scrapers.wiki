@@ -2,7 +2,7 @@ Firstly, thanks for pitching in to volunteer! If you want to help us out as a vo
 
 # Channels
 
-* Please subscribe to [this telegram channel]https://t.me/c19b_data_dump) to receive data source for selected states which don't give out timely data source via public mediums like Twitter, Bulletins etc.
+* Please subscribe to [this telegram channel](https://t.me/c19b_data_dump) to receive data source for selected states which don't give out timely data source via public mediums like Twitter, Bulletins etc.
 
 # Rules of Engagement
 
