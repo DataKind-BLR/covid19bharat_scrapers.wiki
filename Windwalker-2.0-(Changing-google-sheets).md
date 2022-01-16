@@ -24,7 +24,8 @@ In the new sheet `v38` - clear all the Raw_Data entry points
 Open the older version `v37` file and copy the following sheets into the respective destination sheets in `v38`
 1. Copy `v37` `Statewise` sheet data -> `v38` `Statewise_Previous_Partition` (NOTE: paste only as values, without formulas)
 2. Copy `v37` `Districtwise` sheet data -> `v38` `Districtwise_Previous_Partition` (NOTE: paste only as values, without formulas)
-3. Copy `v37` `Statewise_Daily` sheet data -> `v38` `Statewise_Daily` (NOTE: paste only as values, without formulas - this should also have all historical data from **14th Mar, 2021** onwards)
+3. Copy `v37` `Statewise_Daily` sheet data -> `v38` `Statewise_Daily` (NOTE: paste only as values, without formulas - this should also have all historical data from **14th Mar, 2021** onwards. Ensure only the last row has the formula for future date entries)
+4. Copy `v37` `Cases_Time_Series` sheet data -> `v38` `Case_Time_Serices` (NOTE: paste only as values, without formulas - this should also have all historical data from **14th Mar, 2021** onwards. Ensure only the last row has the formula for future date entries)
 
 ### 5. Share
 
