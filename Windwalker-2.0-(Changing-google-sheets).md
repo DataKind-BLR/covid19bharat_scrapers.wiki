@@ -44,3 +44,7 @@ Go to the data repository and add the new sheet id's url to be synched with the 
 2. Synch all the sheets (using sheet ids) for the published url file [over here](https://github.com/DataKind-BLR/covid19bharat_data/blob/49a8ea9d661b87d7e610566a4fb778fe945374b7/src/sheets-to-csv.js#L168). You can sync selected sheets based on it's ids which need to be added to the array of arrays.
 
 3. Synch only the last 2 published urls with the API at the [end of the file](https://github.com/DataKind-BLR/covid19bharat_data/blob/49a8ea9d661b87d7e610566a4fb778fe945374b7/src/sheets-to-csv.js#L276)
+
+### 8. Google Sheets AppScripts
+
+Create the following trigger for triggering `dk_after12Updates_master` function b/w midnight and 1 am daily in AppScripts section of the google sheets
